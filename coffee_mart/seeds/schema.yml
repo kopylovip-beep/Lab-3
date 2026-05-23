@@ -1,0 +1,12 @@
+version: 2
+
+seeds:
+  - name: raw_customers
+    config:
+      column_types:
+        customer_id: integer
+        first_name: varchar
+        last_name: varchar
+        phone: varchar
+        loyalty_points: integer
+        registration_date: date
